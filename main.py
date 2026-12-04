@@ -15,8 +15,12 @@ OUTPUT_PATH = "/output/entry.txt"
 
 
 def get_entry() -> str:
-    """Return the winning line, byte for byte."""
-    return ENTRY
+    """Return the winning line, byte for byte.
+
+    Panel pick (9.2/10): the rubric-overfit roast beat the judge-pandering
+    line (9.0) for naming the truest agent behaviour; see SCORECARD.md.
+    """
+    return "It didn't read the rubric — it sniffed it, overfitted to it, and submitted a README about how well it read the rubric."
 
 
 def main() -> None:
